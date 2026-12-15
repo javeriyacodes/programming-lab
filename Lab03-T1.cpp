@@ -1,0 +1,34 @@
+/*
+Name : Javeriya manzoor
+Rol no : SE-06-2026
+Date : 15-dec-2026
+purpose : shopping bill with 18% sales tax
+*/
+#include<iostream>
+#include<iomanip>
+#include<string>
+using namespace std;
+int main()
+{
+	const double TAX_RATE = 0.18;
+	string itemName;
+	double price;
+	int quantity;
+	cout<< " item name : ";
+	getline(cin,itemName);
+	cout<< " unit price: ";
+	cin>> price;
+	cout << " Quantity : ";
+	cin >> quantity ;
+	double subtotal = price* quantity;
+	double tax= subtotal * TAX_RATE;
+	double total = subtotal + tax;
+	cout << fixed << setprecision (2);
+	cout <<" ================ BILL ================ " << endl;
+	cout << " Item     : " << itemName << endl;
+	cout << " Subtotal :  Rs." << subtotal << endl;
+	cout << " Tax(18%) :  Rs." << tax << endl;
+	cout << " Total    :  Rs." << total << endl;
+	cout << " =============================" << endl;
+	return 0;
+}
